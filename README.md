@@ -135,3 +135,8 @@ Model parameters, grids and calibration settings are in [`src/settings.hpp`](src
 - P. Jäckel (2015), *Let's Be Rational*, Wilmott 2015
 - V. Stanovov, E. Semenkin (2024), *Success Rate-based Adaptive Differential Evolution L-SRTDE for CEC 2024
   Competition*, IEEE CEC 2024
+
+## Licence
+
+The code is released under the [MIT licence](LICENSE). This does not cover the thesis (`docs/thesis.pdf`), which
+remains all rights reserved, or the code in `third_party/`, which keeps its own notices.
