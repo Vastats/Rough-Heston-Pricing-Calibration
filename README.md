@@ -13,7 +13,7 @@ implied volatility surface. It accompanies my master thesis in mathematics at ET
   Riccati equation, and a six-parameter calibration with a differential evolution optimiser.
 - **What I found.** Deforming the integration contour cuts the time per rough Heston price from tens or hundreds of
   milliseconds to a few, but it loses accuracy for very short maturities and extreme strikes. The slower flat contour
-  is the safer reference.
+  is the safer reference as it is mathematically more robust. On a personal note, it is very impressive to me that the deformation works in the first place.
 
 ![Implied volatility against strike for rough Heston and Heston at four maturities](docs/figures/smiles.png)
 
